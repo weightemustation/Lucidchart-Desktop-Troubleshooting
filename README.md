@@ -16,13 +16,6 @@
 4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
 
-# Lucidchart Desktop on Windows — setup & troubleshooting
-
-**Lucidchart-Desktop-Troubleshooting**
-
-Notes for users who need Lucidchart Desktop running on Windows — especially when lucidchart setup fails, updates break, or the app won't start.
-
----
 
 ## Get Lucidchart Desktop on Windows
 
